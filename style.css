@@ -1,7 +1,9 @@
 :root {
     --text: #1a1a3e;
     --blue: #0077c8;
+    --green: #026891;
     --blue-dark: #005fa3;
+    --green-dark
     --white: #ffffff;
 }
 
@@ -45,7 +47,7 @@ body {
     display: inline-block;
     padding: 0.9rem 1.8rem;
     /* background: var(--blue); */
-    background: #026891;
+    background: var(--green);
     color: var(--white);
     font-size: 1.05rem;
     font-weight: 600;
