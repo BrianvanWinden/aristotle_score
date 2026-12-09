@@ -1,7 +1,7 @@
 :root {
     --text: #1a1a3e;
-    --blue: #0077c8;
-    --blue-dark: #005fa3;
+    /* --blue: #0077c8; */
+    /* --blue-dark: #005fa3; */
     --green: #026891;
     --green-dark: #025374;
     --white: #ffffff;
@@ -62,7 +62,7 @@ body {
     background: var(--green-dark);
     transform: translateY(-2px);
     /* box-shadow: 0 6px 16px rgba(0, 119, 200, 0.4); */
-    box-shadow: 0 6px 16px #0269916e;
+    box-shadow: 0 6px 16px rgba(2, 105, 145, 0.4);
 }
 
 .button:focus-visible {
