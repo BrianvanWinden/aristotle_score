@@ -1,0 +1,75 @@
+:root {
+    --text: #1a1a3e;
+    --blue: #0077c8;
+    --blue-dark: #005fa3;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: var(--white);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+}
+
+.hero {
+    width: 100%;
+    max-width: 640px;
+    text-align: center;
+}
+
+/* Logo works as the page title */
+.logo {
+    margin: 0 0 2rem;
+}
+
+.logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 160px;
+    margin: 0 auto;
+}
+
+/* Button under the logo */
+.button {
+    display: inline-block;
+    padding: 0.9rem 1.8rem;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 119, 200, 0.3);
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover,
+.button:focus-visible {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 119, 200, 0.4);
+}
+
+.button:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .button {
+        display: block;
+        font-size: 1rem;
+        padding: 0.9rem 1rem;
+    }
+}
