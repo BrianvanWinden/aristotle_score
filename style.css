@@ -44,13 +44,14 @@ body {
 .button {
     display: inline-block;
     padding: 0.9rem 1.8rem;
-    background: var(--blue);
+    /* background: var(--blue); */
+    background: #026891;
     color: var(--white);
     font-size: 1.05rem;
     font-weight: 600;
     text-decoration: none;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 119, 200, 0.3);
+    box-shadow: 0 4px 12px #02699155;
     transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -58,7 +59,8 @@ body {
 .button:focus-visible {
     background: var(--blue-dark);
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 119, 200, 0.4);
+    /* box-shadow: 0 6px 16px rgba(0, 119, 200, 0.4); */
+    box-shadow: 0 6px 16px #0269916e;
 }
 
 .button:focus-visible {
